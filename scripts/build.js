@@ -31,7 +31,6 @@ async function getFixtures() {
     tests.push({input, id, name, ...properties})
   }
 
-  // eslint-disable-next-line sonarjs/code-eval
   vm.runInNewContext(code, {
     test(input /* , ast, options */) {
       addTest({input, error: false})
