@@ -70,7 +70,7 @@
     "@fisker/prettier-config": "6.0.0",
     "@fisker/release-it-config": "6.0.2",
     "c8": "12.0.0",
-    "del-cli": "7.0.0",
+    "del-cli": "8.0.1",
     "eslint": "10.6.0",
     "imurmurhash-esm": "0.0.2",
     "markdownlint-cli2": "0.22.1",
